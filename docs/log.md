@@ -9,6 +9,23 @@ title: Log
 
 &nbsp;
 
+### 2026-11-28 · Parts ordered
+
+Ordered parts:
+
+- Renogy Wanderer 30A PWM solar charge controller (12V): $27.29
+- SEAFLO 750GPH 12V automatic bilge pump: $24.99
+- Stainless beverage dispenser spigots (2-pack): $16.00
+- Stick-on thermometer strips (3-pack): $4.79
+
+Noodling on two types of showers: one gravity-fed with a spigot valve, the other a ladle-bath style. For the gravity shower, still working on the best way to get 2-5 gallons transferred up on top of the shower easily.
+
+Also still noodling on the best method for bathing long hair. Either a dedicated basin or possibly a garden pump-sprayer style are options.
+
+![Shower pod water system diagram: ladle pod, gravity tank pod, bucket sump and infiltration basin](images/showerpods-water-system.webp)
+
+I get to CA next week and will begin acquiring parts and assembling.
+
 ### 2026-11-07 · Design model
 
 Created a Blender model of the design and an initial parts list for the minimum viable shower pod.
