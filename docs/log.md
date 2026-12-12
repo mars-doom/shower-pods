@@ -9,6 +9,17 @@ title: Log
 
 &nbsp;
 
+### 2026-12-11 · Town run
+
+Bought:
+
+- RV 1/2" hose (Walmart): $14.38
+- Hinges (2): ~$8
+
+### 2026-12-09 · IBC totes
+
+Drove to Bakersfield and bought 4 used IBC totes at $35 each ($140 total). They have sludge inside and need cleaning before use.
+
 ### 2026-11-28 · Parts ordered
 
 Ordered parts:
