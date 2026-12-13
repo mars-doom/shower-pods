@@ -15,7 +15,7 @@ title: Log
 - The sludge was bad, and the old cooking oil had polymerized on the walls. Cleaning it well enough would take too long, and I'm not sure it would be usable even then. I won't use these as shower stalls.
 - New plan: cut the tote down to the bottom 4–6", use that as a shower pan with a deck over it, and use the double-stacked cages as the stall frame.
 - Open question: what to wrap the cages with for the stall walls? Scrap metal, vinyl billboard tarp, wood, or something else.
-- Tested the stainless spigot on a 1-gallon jug. The flow rate is plenty for a shower, so it should work for at least one of the pod variations.
+- Tested the stainless spigot flow rate on a 1-gallon jug. The flow rate is plenty for a shower, so it should work for at least one of the pod variations.
 - Lesson learned: don't buy totes that held used cooking oil. After sitting a year, the oil polymerizes and they're no good.
 
 ![IBC tote in its cage before cleaning](images/showerpods-tote-caged.jpg)
