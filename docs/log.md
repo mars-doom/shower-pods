@@ -9,6 +9,36 @@ title: Log
 
 &nbsp;
 
+### 2026-12-12 · Tote cleanup and spigot test
+
+- Cut the top off one IBC tote and tried to clean it.
+- The sludge was bad, and the old cooking oil had polymerized on the walls. Cleaning it well enough would take many hours, and I'm not sure it would be usable even then. I won't use these as shower stalls.
+- New plan: cut the tote down to the bottom 4–6", use that as a shower pan with a deck over it, and use the double-stacked cages as the stall frame.
+- Open question: what to wrap the cages with for the stall walls? Scrap metal, vinyl billboard tarp, wood, or something else.
+- Tested the stainless spigot flow rate on a 1-gallon jug. The flow rate is plenty for a shower, so it should work for at least one of the pod variations.
+- Lesson learned: don't buy totes that held used cooking oil. After sitting a year, the oil polymerizes and it's too much effort to clean.
+
+![IBC tote in its cage before cleaning](images/showerpods-tote-caged.jpg)
+
+![Tote bottle removed from its cage, next to the empty cage](images/showerpods-tote-uncaged.jpg)
+
+![Tote with the top cut off](images/showerpods-tote-cut-open.jpg)
+
+![Oil sludge in the bottom of the cut-open tote](images/showerpods-tote-sludge.jpg)
+
+![Spigot flow test on a 1-gallon jug](images/showerpods-spigot-test.jpg)
+
+### 2026-12-11 · Town run
+
+Bought:
+
+- RV 1/2" hose (Walmart): $14.38
+- Hinges (2): ~$8
+
+### 2026-12-09 · IBC totes
+
+Drove to Bakersfield and bought 4 used IBC totes at $35 each ($140 total). They have sludge inside and need cleaning before use.
+
 ### 2026-11-28 · Parts ordered
 
 Ordered parts:
