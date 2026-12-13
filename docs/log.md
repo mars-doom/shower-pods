@@ -18,6 +18,12 @@ title: Log
 - Tested the stainless spigot on a 1-gallon jug. The flow rate is plenty for a shower, so it should work for at least one of the pod variations.
 - Lesson learned: don't buy totes that held used cooking oil. After sitting a year, the oil polymerizes and they're no good.
 
+![IBC tote in its cage before cleaning](images/showerpods-tote-caged.jpg)
+
+![Tote bottle removed from its cage, next to the empty cage](images/showerpods-tote-uncaged.jpg)
+
+![Tote with the top cut off](images/showerpods-tote-cut-open.jpg)
+
 ![Spigot flow test on a 1-gallon jug](images/showerpods-spigot-test.jpg)
 
 ### 2026-12-11 · Town run
