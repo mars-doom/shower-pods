@@ -24,6 +24,8 @@ title: Log
 
 ![Tote with the top cut off](images/showerpods-tote-cut-open.jpg)
 
+![Oil sludge in the bottom of the cut-open tote](images/showerpods-tote-sludge.jpg)
+
 ![Spigot flow test on a 1-gallon jug](images/showerpods-spigot-test.jpg)
 
 ### 2026-12-11 · Town run
