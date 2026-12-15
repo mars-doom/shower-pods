@@ -39,6 +39,22 @@ title: Log
 
 After considering the IBC totes, I've decided to go with a 2x4 panelized frame and salvage sheet metal for the stalls.
 
+### 2026-12-13 · Parts run for the solar water heater
+
+Picked up parts at Home Depot (prices include tax):
+
+- 1/2" x 100 ft red PEX pipe (85 ft of it became the coil in the 12-14 heater box): $42.46
+- Ryobi universal water pump, to push water through the system: $38.21
+- 3/8" OSB sheet (for the heater box): $14.80
+- Stainless hose clamps, 2 at 1/2" x 1-1/4" and 3 at 3/8" x 7/8": $11.25
+- 1/2" SharkBite female adapter: $10.56
+- Painter's Touch 2X flat black spray paint (for the inside of the box): $6.53
+- Brass bushing, 1/2" MIP x 1/4" FIP: $6.08
+- 1/4" ID clear vinyl tubing, 10 ft (for the pump): $5.18
+- Brass barb, 1/4" barb x 1/4" MIP: $4.97
+
+Total: $140.04
+
 ### 2026-12-12 · Tote cleanup and spigot test
 
 - Cut the top off one IBC tote and tried to clean it.
