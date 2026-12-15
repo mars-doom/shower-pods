@@ -9,6 +9,34 @@ title: Log
 
 &nbsp;
 
+### 2026-12-14 · Solar water heater box
+
+- Pried the glass pane out of an old single-pane salvage window to use as glazing.
+- Built a box out of OSB and 2x3s, sized to the pane. Outside dimensions are 32.5" x 34". The glazing is 2" smaller each way, 30.5" x 32".
+- Screwed down leftover aluminum flashing as the backing.
+- Routed a lip around the inside of the frame for the glass to sit down into.
+- Drilled a hole for the PEX to come out, then placed blocks and hold-down bars to keep the coil in place.
+- Wound 85 ft of 1/2" PEX-A into the box from a 100 ft coil, with about 15 ft left over.
+- Next steps: paint the inside black, install the glazing so it's easy to take off again, and get quick-disconnect fittings to plug things into it.
+
+![Salvaged single-pane window before pulling the glass](images/showerpods-heater-salvage-window.jpg)
+
+![OSB and 2x3 box sized to the glass pane](images/showerpods-heater-box-frame.jpg)
+
+![Laying out leftover aluminum flashing as backing](images/showerpods-heater-flashing-layout.jpg)
+
+![Flashing screwed down and the inner lip being routed](images/showerpods-heater-flashing-routed.jpg)
+
+![Routed lip for the glazing to sit in](images/showerpods-heater-glazing-lip.jpg)
+
+![PEX exit hole through the side of the box](images/showerpods-heater-pex-exit.jpg)
+
+![Blocks screwed down to hold the PEX coil](images/showerpods-heater-pex-blocks.jpg)
+
+![Winding the PEX into the box](images/showerpods-heater-pex-winding.jpg)
+
+![Finished coil with hold-down bars, both ends out the side](images/showerpods-heater-pex-coil-done.jpg)
+
 ### 2026-12-12 · Tote cleanup and spigot test
 
 - Cut the top off one IBC tote and tried to clean it.
