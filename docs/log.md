@@ -37,6 +37,8 @@ title: Log
 
 ![Finished coil with hold-down bars, both ends out the side](images/showerpods-heater-pex-coil-done.jpg)
 
+After considering the IBC totes, I've decided to go with a 2x4 panelized frame and salvage sheet metal for the stalls.
+
 ### 2026-12-12 · Tote cleanup and spigot test
 
 - Cut the top off one IBC tote and tried to clean it.
