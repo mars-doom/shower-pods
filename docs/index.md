@@ -3,9 +3,9 @@ title: Index
 ---
 # Shower Pods
 
-![Shower pod design model, front view](images/showerpods-courtyard.jpg)
+![Solar water heater box with 85 ft PEX coil](images/showerpods-heater-pex-coil-done.jpg)
 
-**Status:** Early design 
+**Status:** FAFO 
 
 **Maker:** Tyler Disney · Mars College Dept of Makers, 2027
 
@@ -13,6 +13,8 @@ title: Index
 
 **Brief Summary:**
 Offgrid solar shower pods. The intent of this project is to build low-cost, self-contained, durable shower pods appropriate for remote and offgrid locations. This is the project of Tyler Disney, a Maker-in-Residence at Mars College 2027.
+
+See the [log](log.md) for current status.
 
 ## Pages
 
