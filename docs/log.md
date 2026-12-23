@@ -9,6 +9,12 @@ title: Log
 
 &nbsp;
 
+### 2026-12-21 · Pre-build rinse station, testing the spigot
+
+I hung a jug with one of the spigots off the side of my trailer so I can rinse off during pre-build before the real showers get constructed. Also, I wanted to test the flowrate of the spigots and how well the pull-cord idea works. The flowrate is perfectly adequate. The pull-cord needs to be set up just right to fully open the valve without torquing the connection - just attaching a cord to the handle and pulling straight down isn't quite good enough. Redirecting the cord so it pulls exactly right will be worth the effort.
+
+![Plastic jug with a spigot on a 2x4 bracket, mounted high on the side of the trailer](images/showerpods-jug-spigot-mount.jpg)
+
 ### 2026-12-14 · Solar water heater box
 
 - Pried the glass pane out of an old single-pane salvage window to use as glazing.
