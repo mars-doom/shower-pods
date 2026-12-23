@@ -9,12 +9,9 @@ title: Log
 
 &nbsp;
 
-### 2026-12-XX · Jug and spigot mount
+### 2026-12-21 · Pre-build rinse station, testing the spigot
 
-- Fitted a spigot near the bottom of a reused plastic food jug.
-- Built a small 2x4 bracket to hold the jug, mounted up high on the side of the trailer.
-- Tied the jug to the bracket with cord around its neck.
-- Hung a long loop of cord from the spigot so it can be reached from below.
+I hung a jug with one of the spigots off the side of my trailer so I can rinse off during pre-build before the real showers get constructed. Also, I wanted to test the flowrate of the spigots and how well the pull-cord idea works. The flowrate is perfectly adequate. The pull-cord needs to be set up just right to fully open the valve without torquing the connection - just attaching a cord to the handle and pulling straight down isn't quite good enough. Redirecting the cord so it pulls exactly right will be worth the effort.
 
 ![Plastic jug with a spigot on a 2x4 bracket, mounted high on the side of the trailer](images/showerpods-jug-spigot-mount.jpg)
 
