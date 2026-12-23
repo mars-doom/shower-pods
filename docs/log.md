@@ -9,6 +9,15 @@ title: Log
 
 &nbsp;
 
+### 2026-12-XX · Jug and spigot mount
+
+- Fitted a spigot near the bottom of a reused plastic food jug.
+- Built a small 2x4 bracket to hold the jug, mounted up high on the side of the trailer.
+- Tied the jug to the bracket with cord around its neck.
+- Hung a long loop of cord from the spigot so it can be reached from below.
+
+![Plastic jug with a spigot on a 2x4 bracket, mounted high on the side of the trailer](images/showerpods-jug-spigot-mount.jpg)
+
 ### 2026-12-14 · Solar water heater box
 
 - Pried the glass pane out of an old single-pane salvage window to use as glazing.
