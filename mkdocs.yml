@@ -22,23 +22,30 @@ hooks:
 
 theme:
   name: material
-  palette:
-    - scheme: default
-      primary: black
-      accent: blue
-      toggle:
-        icon: material/brightness-4
-        name: Dark mode
+  logo: assets/doom-logo.png
+  font: false                # doom.css sets the fonts
+  palette:                   # dark first, so the site starts dark like the hub
     - scheme: slate
-      primary: black
-      accent: blue
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Dark mode
   features:
+    - navigation.tabs
     - navigation.footer
     - navigation.top
     - search.highlight
+
+extra_css:                   # the DooM look, shared with the hub
+  - https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap
+  - assets/doom.css
 
 plugins:
   - search

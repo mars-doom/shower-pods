@@ -1,0 +1,149 @@
+/* DooM look for project sites, matching the hub at https://mars-doom.github.io/
+   Edit only in the doom-template repo so every project matches.
+
+   The colors, fonts and rules come from the hub's assets/style.css: black ground,
+   desert tan text, orange only as an accent, thin-line cards. Sizes are in Material's
+   rem, where 1rem is 20px. */
+
+/* ---- Colors and fonts ---- */
+[data-md-color-scheme] {
+  --doom-bg: #000;
+  --doom-ink: #ebe9e0;
+  --doom-line: rgb(235 233 224 / 0.3);
+  --doom-accent: #ea580c;
+  color-scheme: dark;
+}
+[data-md-color-scheme="default"] {
+  --doom-bg: #ebe9e0;
+  --doom-ink: #000;
+  --doom-line: rgb(0 0 0 / 0.3);
+  --doom-accent: #c2410c;     /* the brighter orange is too faint on tan */
+  color-scheme: light;
+}
+@media print {
+  [data-md-color-scheme] {
+    --doom-bg: #fff;
+    --doom-ink: #000;
+    --doom-line: rgb(0 0 0 / 0.3);
+    color-scheme: light;
+  }
+}
+[data-md-color-scheme] {
+  --md-text-font: "Space Grotesk";
+  --md-code-font: "IBM Plex Mono";
+  --md-primary-fg-color: var(--doom-bg);
+  --md-primary-fg-color--light: var(--doom-bg);
+  --md-primary-fg-color--dark: var(--doom-bg);
+  --md-primary-bg-color: var(--doom-ink);
+  --md-primary-bg-color--light: var(--doom-ink);
+  --md-accent-fg-color: var(--doom-ink);
+  --md-accent-fg-color--transparent: var(--doom-line);
+  --md-accent-bg-color: var(--doom-bg);
+  --md-default-bg-color: var(--doom-bg);
+  --md-default-fg-color: var(--doom-ink);
+  --md-default-fg-color--light: var(--doom-ink);
+  --md-default-fg-color--lighter: var(--doom-line);
+  --md-default-fg-color--lightest: var(--doom-line);
+  --md-typeset-color: var(--doom-ink);
+  --md-typeset-a-color: var(--doom-ink);
+  --md-typeset-table-color: var(--doom-line);
+  --md-typeset-table-color--light: transparent;
+  --md-typeset-mark-color: var(--doom-line);
+  --md-code-bg-color: var(--doom-bg);
+  --md-code-fg-color: var(--doom-ink);
+  --md-admonition-bg-color: var(--doom-bg);
+  --md-admonition-fg-color: var(--doom-ink);
+  --md-footer-bg-color: var(--doom-bg);
+  --md-footer-bg-color--dark: var(--doom-bg);
+  --md-footer-fg-color: var(--doom-ink);
+  --md-footer-fg-color--light: var(--doom-ink);
+  --md-footer-fg-color--lighter: var(--doom-ink);
+  --md-mermaid-node-bg-color: var(--doom-bg);
+  --md-mermaid-node-fg-color: var(--doom-ink);
+  --md-shadow-z1: none;
+  --md-shadow-z2: none;
+  --md-shadow-z3: none;
+}
+:focus-visible { outline: 3px solid var(--doom-accent); outline-offset: 2px; }
+
+/* ---- Header ---- */
+.md-header { border-bottom: 2px solid var(--doom-ink); }
+.md-header--shadow { box-shadow: none; }
+.md-header__title { font-weight: 700; }
+/* The artwork is black, so it is used as a mask and filled with the text color. */
+.md-header__button.md-logo {
+  flex: none; width: 5.25rem; height: 1.8rem; margin: 0.3rem 0.2rem; padding: 0;
+  background: var(--doom-ink);
+  -webkit-mask: url("doom-logo.png") center / contain no-repeat;
+  mask: url("doom-logo.png") center / contain no-repeat;
+  print-color-adjust: exact; -webkit-print-color-adjust: exact;
+}
+.md-header__button.md-logo img { visibility: hidden; }
+/* Material hides the logo on phones; the hub keeps it, a little smaller. */
+@media screen and (max-width: 76.2344em) {
+  .md-header__button.md-logo { display: block; width: 3.5rem; height: 1.2rem; margin: 0 0.2rem; }
+  .md-header .md-header__title { font-size: 0.7rem; margin: 0 0.2rem; }
+}
+.md-search__form { border: 1px solid var(--doom-ink); border-radius: 0.3rem; background: var(--doom-bg); }
+.md-search__form:hover { background: var(--doom-bg); border-color: var(--doom-accent); }
+.md-search__input::placeholder, .md-search__input + .md-search__icon { color: var(--doom-ink); }
+.md-search__output { border: 1px solid var(--doom-line); }
+
+/* ---- Page tabs, shown at every width like the hub's ---- */
+.md-tabs { display: block; background: var(--doom-bg); border-bottom: 1px solid var(--doom-line); }
+.md-tabs__list { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+.md-tabs__item { height: 2.4rem; padding: 0 0.6rem; }
+.md-tabs__link {
+  display: flex; align-items: center; height: 100%; margin: 0; padding-top: 4px;
+  font-size: 0.85rem; font-weight: 500; opacity: 1; border-bottom: 4px solid transparent;
+}
+.md-tabs__link:hover { border-bottom-color: var(--doom-line); }
+.md-tabs__item--active .md-tabs__link { font-weight: 700; border-bottom-color: var(--doom-accent); }
+.md-tabs__link:focus-visible { outline-offset: -3px; }
+/* The tabs already list the pages, so the wide-screen side menu would only repeat them. */
+@media screen and (min-width: 76.25em) { .md-sidebar--primary { display: none; } }
+
+/* ---- Side outline ---- */
+.md-nav { font-size: 0.75rem; }
+.md-nav__title { font-weight: 700; }
+.md-nav__link--active, .md-nav__item .md-nav__link--active { font-weight: 700; color: var(--doom-ink); }
+.md-nav__link:is(:hover, :focus) {
+  text-decoration: underline; text-decoration-color: var(--doom-accent); text-decoration-thickness: 2px;
+}
+
+/* ---- Page text ---- */
+.md-typeset { font-size: 0.85rem; font-weight: 500; line-height: 1.6; font-variant-numeric: tabular-nums; }
+.md-typeset :is(h1, h2, h3, h4) { font-weight: 700; color: var(--doom-ink); letter-spacing: 0; text-wrap: balance; }
+.md-typeset h1 { font-size: clamp(1.6rem, 4vw, 2rem); line-height: 1.1; letter-spacing: -0.01em; }
+.md-typeset h2 { font-size: 1.33rem; line-height: 1.15; }
+.md-typeset h3 { font-size: 0.95rem; line-height: 1.3; }
+.md-typeset a:not(.headerlink, .md-button, .md-icon) {
+  text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px;
+}
+.md-typeset a:not(.headerlink, .md-button, .md-icon):hover {
+  text-decoration-color: var(--doom-accent); text-decoration-thickness: 2px;
+}
+.md-typeset img { border-radius: 0.4rem; }
+.md-typeset code { border: 1px solid var(--doom-line); border-radius: 0.2rem; }
+.md-typeset pre > code { border-radius: 0.4rem; }
+.md-typeset blockquote { color: var(--doom-ink); border-left: 2px solid var(--doom-ink); }
+.md-typeset hr { border-bottom-color: var(--doom-line); }
+.md-typeset table:not([class]) {
+  font-size: 0.75rem; border: 1px solid var(--doom-line); border-radius: 0.4rem;
+}
+.md-typeset table:not([class]) th { font-weight: 700; }
+.md-typeset table:not([class]) :is(th, td) { padding: 0.4rem 0.6rem; }
+
+/* Message boxes: the title says what kind it is; orange is kept for warnings. */
+.md-typeset :is(.admonition, details) {
+  font-size: 0.8rem; border: 1px solid var(--doom-line) !important; border-radius: 0.5rem;
+}
+.md-typeset :is(.admonition, details):is(.warning, .danger, .failure, .bug) { border: 2px solid var(--doom-accent) !important; }
+.md-typeset :is(.admonition-title, summary) { background-color: transparent !important; }
+.md-typeset :is(.admonition-title, summary)::before { background-color: var(--doom-ink) !important; }
+
+/* ---- Footer ---- */
+.md-footer { border-top: 1px solid var(--doom-line); }
+.md-footer-meta { border-top: 1px solid var(--doom-line); font-family: var(--md-code-font-family); }
+.md-top { border: 1px solid var(--doom-ink); border-radius: 0.3rem; }
+@media print { .md-tabs { display: none; } }
