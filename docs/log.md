@@ -9,6 +9,18 @@ title: Log
 
 &nbsp;
 
+### 2026-12-26 · Pallet rack shower module concept
+
+Working through a design to add a shower module to the end of the DooM Workshop structure using two 8' pallet rack uprights.
+
+![Render of the shower module at night from eye level, with the door open](images/showerpods-rack-module-night-eye-level.jpg)
+
+![Render of the module at night with the front open, showing two showers side by side](images/showerpods-rack-module-night-open-front.jpg)
+
+![Render of the inside of a shower at midday, looking up at the clear corrugated roof](images/showerpods-rack-module-midday-inside.jpg)
+
+![Render of the module at night from above, seen through the clear roof](images/showerpods-rack-module-night-raised.jpg)
+
 ### 2026-12-21 · Pre-build rinse station, testing the spigot
 
 I hung a jug with one of the spigots off the side of my trailer so I can rinse off during pre-build before the real showers get constructed. Also, I wanted to test the flowrate of the spigots and how well the pull-cord idea works. The flowrate is perfectly adequate. The pull-cord needs to be set up just right to fully open the valve without torquing the connection - just attaching a cord to the handle and pulling straight down isn't quite good enough. Redirecting the cord so it pulls exactly right will be worth the effort.
