@@ -9,6 +9,22 @@ title: Log
 
 &nbsp;
 
+### 2026-12-27 · Shower module assembly drawings, v1
+
+Isometric drawings for putting the pallet rack shower module together: the completed module, exploded views with the lumber labeled, the drain plumbing, and a parts list.
+
+[Shower pod assembly drawings, v1 (PDF, 5 sheets, 11x17)](https://github.com/mars-doom/shower-pods/blob/main/files/drawings/shower-pod-assembly-drawings-v1.pdf)
+
+![Sheet 1: the completed shower pod with the plywood, doors, metal and roof see-through, parts labeled](images/showerpods-assembly-v1-1-completed.png)
+
+![Sheet 2: exploded view of the rack, floor, pans and 2x4 frame, with each board labeled by length](images/showerpods-assembly-v1-2-exploded-frame.png)
+
+![Sheet 3: exploded view of the plywood, doors, galvanized lining and clear roof around the frame](images/showerpods-assembly-v1-3-exploded-sheets.png)
+
+![Sheet 4: the drain run from the two pans to the sump, with close-ups of the drain joint and the wall exit](images/showerpods-assembly-v1-4-plumbing.png)
+
+![Sheet 5: floor layout from above, parts list, rail heights, build order and notes](images/showerpods-assembly-v1-5-parts-and-notes.png)
+
 ### 2026-12-26 · Pallet rack shower module concept
 
 Working through a design to add a shower module to the end of the DooM Workshop structure using two 8' pallet rack uprights.
